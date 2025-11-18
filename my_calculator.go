@@ -16,30 +16,28 @@ func main() {
 	fmt.Print("\nPlease Enter the operation (+,-,*,/):")
 	fmt.Scan(&operator)
 
-	if operator == "+" {
+	switch (operator){
+	case='+':
 
-		numb3 = numb1 + numb2
+	numb3 = numb1 + numb2
 
-		fmt.Printf("\n The addition(+) of %d and %d is: %d", numb1, numb2, numb3)
-	}
+	fmt.Printf("\n The addition(+) of %d and %d is: %d", numb1, numb2, numb3)
 
-	if operator == "-" {
+	case='-':
 
-		numb4 = numb1 - numb2
+	numb4 = numb1 - numb2
 
-		fmt.Printf("\nThe substraction(-) of '%d' and '%d' is: '%d'", numb1, numb2, numb4)
+	fmt.Printf("\nThe substraction(-) of '%d' and '%d' is: '%d'", numb1, numb2, numb4)
 
-	}
-
-	if operator == "*" {
+	case='*':
 
 		numb5 = numb1 * numb2
 
 		fmt.Printf("\nThe Multiplication(*) of %d and %d is: %d ", numb1, numb2, numb5)
 
-	}
+	
 
-	if operator == "/" {
+	case='/':
 
 		if numb2 == 0 {
 			fmt.Print("\nDivision by zero is not allowed\n")
@@ -49,6 +47,8 @@ func main() {
 
 			fmt.Printf("\nThe Divison of %d and %d is: %d ", numb1, numb2, numb6)
 		}
-	}
-
+	
+		default
+		printf("invalid operator! ")
+}
 }
